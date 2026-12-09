@@ -8,4 +8,4 @@ links:
   github: qchiujunhao
 ---
 
-Junhao is a Software Engineer at Moffitt Cancer Center.
+Junhao is a Software Engineer at Moffitt Cancer Center who develops open-source software for data analysis.

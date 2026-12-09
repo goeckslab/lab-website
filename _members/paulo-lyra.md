@@ -1,7 +1,7 @@
 ---
 name: Paulo Cilas M Lyra Jr
 image: images/paulo-lyra.jpg
-role: programmer
+role: mlengineer
 aliases:
   - Paulo Cilas M Lyra Jr
   - Paulo CML
