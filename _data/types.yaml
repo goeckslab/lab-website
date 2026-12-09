@@ -26,6 +26,10 @@ programmer:
   icon: fa-solid fa-code
   description: Software Engineer
 
+mlengineer:
+  icon: fa-solid fa-hexagon-nodes
+  description: Machine Learning Engineer
+
 alumniphd:
   icon:
   description: Ph.D. alumnus
